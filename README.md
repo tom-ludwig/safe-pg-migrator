@@ -1,6 +1,6 @@
 # safe-pg-migrator
 
-> [!info] WIP
+> [!NOTE]
 > This project is in its early stage where the goals are still defined.
 
 The main idea is to keep using normal sql syntax, for if you mess up something really bad or just don't want to use this tool you can switch to simple sql version migration tools without depending on this.
